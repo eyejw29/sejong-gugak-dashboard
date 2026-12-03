@@ -7903,5 +7903,39 @@
     "result": null,
     "resultAt": null,
     "closed": false
+  },
+  {
+    "id": 290,
+    "title": "2027 공연예술 플랫폼 후속지원 공모 (예술경영지원센터, PAMS·저니투코리안뮤직·SPAF 선정단체의 해외 초청 투어 지원, 사업당 최대 3천만원)",
+    "org": "(재)예술경영지원센터 (공연해외진출팀)",
+    "type": "국제교류",
+    "target": "2022~2026년 센터 공연예술 플랫폼(서울아트마켓 PAMS Choice·PAMS Pitching, 저니투코리안뮤직, 서울국제공연예술제 국내초청작) 공모에 선정 후 참여한 한국 공연예술 단체 중 해외기관 후속 초청 예정 단체",
+    "deadline": "2026-11-30(월) ~ 2026-12-18(금) (NCAS 접수, 마감 시각 공고문 미기재 — 모름. 문화포털 표기 시작일은 12-01)",
+    "deadlineDate": "2026-12-18",
+    "openDate": "2026-11-30",
+    "relevance": "low",
+    "verified": true,
+    "verifySource": "예술경영지원센터 공고문 PDF 원문 직접 열람 (2026-12-03 일일수집·M6, 문화포털 rcrtSn=257561 경유)",
+    "verifyUrl": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=2&rcrtSn=257561&menuNo=200104",
+    "applyUrl": "국가문화예술지원시스템(NCAS) — 공모신청서 양식(hwp) 작성 후 필수서류와 함께 제출, 우편·방문 불가. 문의 csk@gokams.or.kr / 02-708-2275. 센터 공지 https://www.gokams.or.kr/01_news/notice_view.aspx?Idx=4609",
+    "qualification": "단체만(사업자등록증·고유번호증). 위 플랫폼 2022~2026 선정·참여 이력 필수, 2개 이상 해외기관 초청 투어(초청료 지급 필수), 2027-01~2028-12 개최·완료 사업. 필수서류: 신청서, 초청장 또는 공연계약서, 사업자등록증/고유번호증, 서약서·동의서, 화물운송 견적서(해당 시). 자부담 10% 이상",
+    "qualifyFit": "단체의 PAMS 등 플랫폼 선정 이력 여부 모름 — 이력·해외 초청 없으면 신청 불가",
+    "budget": "총 177,000,000원 내외(2027 개최사업), 1개 사업당 최대 3천만원(국외여비·화물운송비·홍보마케팅), 단체당 연 최대 3개 사업",
+    "budgetScale": "중",
+    "budgetNote": "자부담 전체 사업비 10% 이상. 심사 12월 5주, 결과 2027-01 1주 예정",
+    "note": "🆕 신규 (2026-12-03 일일수집·M6)",
+    "tags": [
+      "국제교류",
+      "해외투어",
+      "PAMS",
+      "2027",
+      "전국"
+    ],
+    "confirmedSourceUrl": null,
+    "decision": null,
+    "decisionAt": null,
+    "result": null,
+    "resultAt": null,
+    "closed": false
   }
 ]
