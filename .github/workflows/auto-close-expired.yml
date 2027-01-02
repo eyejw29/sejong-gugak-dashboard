@@ -63,31 +63,18 @@ jobs:
               json.dump({"date": today, "items": changed}, f, ensure_ascii=False, indent=2)
           PYTHON_SCRIPT
 
-      - name: Commit announcement changes
-        id: commit-data
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet data/announcements.json; then
-            echo "changed=false" >> $GITHUB_OUTPUT
-            echo "변경 없음 — 스킵"
-          else
-            git add data/announcements.json
-            git commit -m "자동: 마감 공고 closed 처리 ($(date +%Y-%m-%d))"
-            git push
-            echo "changed=true" >> $GITHUB_OUTPUT
-          fi
-
       - name: Rebuild dashboard (build.py)
-        if: steps.commit-data.outputs.changed == 'true'
+        if: steps.autoclose.outputs.changed_count != '0'
         run: |
           python3 scripts/build.py --data-dir data --template templates/dashboard.html --output index.html
 
-      - name: Commit rebuilt dashboard
-        if: steps.commit-data.outputs.changed == 'true'
+      # 데이터와 화면을 한 번에 push 한다. 두 번 나눠 push 하면 Pages 배포가 두 번 시작되고,
+      # 앞선 배포가 나중 배포를 취소해 옛 화면이 남을 수 있다 (2026-12-04 사례).
+      - name: Commit and push (data + dashboard)
+        if: steps.autoclose.outputs.changed_count != '0'
         run: |
-          git add index.html
-          if ! git diff --cached --quiet index.html; then
-            git commit -m "자동: 대시보드 리빌드 ($(date +%Y-%m-%d))"
-            git push
-          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/announcements.json index.html
+          git commit -m "자동: 마감 공고 closed 처리 + 대시보드 리빌드 ($(date +%Y-%m-%d))"
+          git push
